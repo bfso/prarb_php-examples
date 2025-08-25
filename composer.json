@@ -1,7 +1,6 @@
 {
     "require": {
         "phpunit/phpunit": "^8.4",
-        "fzaninotto/faker": "*",
-        "ext-mysqli": "*"
+        "fzaninotto/faker": "*"
     }
 }
